@@ -1,0 +1,26 @@
+# Raw large datasets (>50MB)
+archive(1)/
+data/supply_chain_clean_powerbi.csv
+
+# Local helper / intermediate build files (keep repo strictly to required deliverables)
+dashboard/PowerBI_Build_Guide_and_DAX.md
+dashboard/Executive_Dashboard_Preview.html
+dashboard/DataCo_Executive_Theme.json
+dashboard/Supply_Chain_Dashboard.pbip
+dashboard/Supply_Chain_Dashboard.Report/
+dashboard/Supply_Chain_Dashboard.SemanticModel/
+dashboard/images/Executive_Dashboard_Layout_Reference.png
+documentation/Project_Documentation_Report.html
+documentation/ml_metrics.json
+documentation/figures/
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
